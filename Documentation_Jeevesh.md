@@ -98,8 +98,9 @@ python lerobot/scripts/control_robot.py \
 
 Output for single motor teleoperation:
 
+```bash
 INFO 2025-05-23 12:51:40 rol_utils.py:82 dt:45.88 (21.8hz) dtRlead:17.38 (57.5hz) dtWfoll: 0.43 (2341.0hz) dtRfoll:28.02 (35.7hz)
-
+```
 - Potential Issues:
     - Baud rate ❌
     - Cable ❌
