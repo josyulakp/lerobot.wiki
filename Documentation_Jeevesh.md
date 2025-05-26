@@ -85,7 +85,7 @@ python lerobot/scripts/control_robot.py \
 ### Fail in group read.
 
 1. It is working if we read individual ✅
-2. `\home\Documents\Perceptyne\lerobot_misc\communocation_check.py` suggests that it is able to read until group of 3. **not >3.**
+2. By running, `\home\Documents\Perceptyne\lerobot_misc\communocation_check.py` suggests that it is able to read until group of 3. **not >3.**
 
 ### Fix:
 
