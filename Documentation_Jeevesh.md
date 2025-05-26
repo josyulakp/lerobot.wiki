@@ -106,3 +106,16 @@ INFO 2025-05-23 12:51:40 rol_utils.py:82 dt:45.88 (21.8hz) dtRlead:17.38 (57.5hz
     - Cable ❌
     - Communication from motor *(How to findout)*
     - usb serial communication ❌
+
+## Debugging files
+
+- `find_motors.py`  → Search for all available motors
+- `low_latency.py`  → Set the USB_LATENCY to 1ms
+    - Works only on FTDI (mine is CP2102 {default 2ms})
+- `port_sniffer.py` → Will read the specified port continuously
+- `read_whole_memory.py`  → Reads whole ST_memory table of specified port and ID’s
+- `test_baudrate.py`  → Will try setting different baudrates b/w esp32 and usb port
+    - Should push a dynamic baud changing code to esp32 before running this
+- `test_freq.py`   → Reading frequency of both arms
+- `test_write.py`  →  Move follower arms to way points(#2) and capture them and write them to move whole arm in a given trajectory.
+- `write_memory.py`  →  Writes given value to a given name in memory for multiple ID’s
