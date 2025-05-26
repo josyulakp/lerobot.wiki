@@ -27,10 +27,10 @@ When using `miniconda`, install `ffmpeg` in your environment:
 conda install ffmpeg -c conda-forge
 ```
 
-### 4. Install LeRobot with dependencies for the feetech motors:
+### 4. Install LeRobot with dependencies:
 
 ```bash
-cd ~/lerobot && pip install -e ".[feetech]"
+cd ~/lerobot && pip install -e .
 ```
 
 ### 5. Find the USB ports associated to each arm
