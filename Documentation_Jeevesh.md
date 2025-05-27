@@ -142,7 +142,6 @@ After you are able to teloperate, collect the data by following below procedure.
         Find the token by creating or i had it in passkeys in Notion → Perceptyne
         
 3. Start Recording
-    1. *Instead of `HF_USER` provide your Hugging Face Username.
 
 ```bash
 python lerobot/scripts/control_robot.py \
@@ -159,3 +158,7 @@ python lerobot/scripts/control_robot.py \
   --control.display_data=true \
   --control.push_to_hub=true
 ```
+- *Instead of `HF_USER` provide your Hugging Face Username.
+- `→`  to end episode / resetting and proceed further.
+- `←`  to rerun the present episode from start
+- `Esc`  to stop recording and upload till collected.
