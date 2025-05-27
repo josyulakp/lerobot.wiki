@@ -118,4 +118,44 @@ INFO 2025-05-23 12:51:40 rol_utils.py:82 dt:45.88 (21.8hz) dtRlead:17.38 (57.5hz
     - Should push a dynamic baud changing code to esp32 before running this
 - `test_freq.py`   → Reading frequency of both arms
 - `test_write.py`  →  Move follower arms to way points(#2) and capture them and write them to move whole arm in a given trajectory.
-- `write_memory.py`  →  Writes given value to a given name in memory for multiple ID’s
+- `write_memory.py`  →  Writes given value to a given name in memory for multiple ID’s.
+
+
+## Data Collection
+
+After you are able to teloperate, collect the data by following below procedure.
+
+
+1. Connect to cameras
+    1. Run `python lerobot/common/robot_devices/cameras/opencv.py \
+    --images-dir outputs/images_from_opencv_cameras` to find cameras
+    2. or `ls \dev\video*`  to find camera indices
+    3. Run `gst-launch-1.0 v4l2src device=/dev/video2 ! videoconvert ! autovideosink` to view the camera 
+        1. Before running this download gstreamer using https://gstreamer.freedesktop.org/documentation/installing/on-linux.html?gi-language=c
+    4. Change in configs the ids of cameras and fps , etc…
+    5. To find serial no of realsense run with random , it will only give a correct value available.
+2. Record data on local + hub
+    1. Create a token(in your hugging face account settings) and add it to CLI by running:
+        
+        `huggingface-cli login --token ${HUGGINGFACE_TOKEN} --add-to-git-credential`
+        
+        Find the token by creating or i had it in passkeys in Notion → Perceptyne
+        
+3. Start Recording
+    1. *Instead of `HF_USER` provide your Hugging Face Username.
+
+```bash
+python lerobot/scripts/control_robot.py \
+  --robot.type=so101 \
+  --control.type=record \
+  --control.fps=30 \
+  --control.single_task="Grasp a lego block and put it in the bin." \
+  --control.repo_id=${HF_USER}/so101_test \
+  --control.tags='["so101","tutorial"]' \
+  --control.warmup_time_s=5 \
+  --control.episode_time_s=30 \
+  --control.reset_time_s=30 \
+  --control.num_episodes=2 \
+  --control.display_data=true \
+  --control.push_to_hub=true
+```
