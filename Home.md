@@ -82,6 +82,11 @@ sudo modprobe usbip-host
 sudo usbip bind -b 1-11
 ```
 
+Start the usbip server 
+```
+sudo usbipd -D
+``` 
+
 **Remote Machine**
 
 ```
