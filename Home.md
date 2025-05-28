@@ -74,7 +74,7 @@ pip3 install -U hello-robot-stretch-body
 ```
 
 ## Attach USB to the remote server 
-**Local Machine** (find the appropriate usbid number corresponding to your device)
+**Local Machine** (find the appropriate usbid number corresponding to your device using dmesg)
 
 ```
 sudo modprobe usbip-core
