@@ -162,3 +162,25 @@ python lerobot/scripts/control_robot.py \
 - `→`  to end episode / resetting and proceed further.
 - `←`  to rerun the present episode from start
 - `Esc`  to stop recording and upload till collected.
+
+
+## SC Servo debug
+
+1. Clone the gitee repo using following command:
+    
+    ```bash
+    git clone https://gitee.com/ftservo/fddebug.git
+    ```
+    
+    or download from https://gitee.com/ftservo/fddebug/tree/master
+    
+2. Check the version and download appropriate:`(fddebug-> Readme.md)` .
+    1. For STS use 1.9.8 or higher
+3. Download using FD.exe
+4. Select Baud , port and click on Open to open the port.
+    
+    ![image.png](attachment:b3328c7c-1e01-41bf-bc86-7d775e768a0e:image.png)
+    
+5. To upgrade , go to upgrade and select irware file if there or click on online to get the latest available firmware and update.
+    
+    ![image.png](attachment:8bc6097b-9c04-4244-a799-98f2fbab29e3:image.png)
