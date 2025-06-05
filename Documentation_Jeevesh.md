@@ -164,7 +164,7 @@ python lerobot/scripts/control_robot.py \
 - `Esc`  to stop recording and upload till collected.
 
 
-## SC Servo debug
+## Feetech's SC Servo debug
 NOTE: We can update firware only using windows.For linux we can debug and access memory table using https://github.com/Kotakku/FT_SCServo_Debug_Qt
 1. Clone the gitee repo using following command:
     
