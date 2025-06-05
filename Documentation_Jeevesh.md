@@ -165,7 +165,7 @@ python lerobot/scripts/control_robot.py \
 
 
 ## SC Servo debug
-
+NOTE: We can update firware only using windows.For linux we can debug and access memory table using https://github.com/Kotakku/FT_SCServo_Debug_Qt
 1. Clone the gitee repo using following command:
     
     ```bash
@@ -176,7 +176,7 @@ python lerobot/scripts/control_robot.py \
     
 2. Check the version and download appropriate:`(fddebug-> Readme.md)` .
     1. For STS use 1.9.8 or higher
-3. Download using FD.exe
+3. Download the debug tool using FD.exe
 4. Select Baud , port and click on Open to open the port.
     
     ![image.png](attachment:b3328c7c-1e01-41bf-bc86-7d775e768a0e:image.png)
